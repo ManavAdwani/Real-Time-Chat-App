@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real-Time Chat App</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'chat/style.css' %}">
+</head>
+<body>
+    <div class="chat-container">
+        <header class="chat-header">
+            <h1>Real Time Chat</h1>
+            <div id="username-display"></div>
+        </header>
+        
+        <div id="chat-log" class="chat-log">
+            <!-- Messages will appear here -->
+        </div>
+        
+        <div class="chat-input-area">
+            <input type="file" id="chat-file-input" style="display: none;">
+            <label for="chat-file-input" id="chat-file-button" title="Attach File">📎</label>
+            <input id="chat-message-input" type="text" placeholder="Type message here....">
+            <button id="chat-message-submit">Send</button>
+        </div>
+    </div>
+
+    <!-- Username Modal -->
+    <div id="username-modal" class="modal">
+        <div class="modal-content">
+            <h2>Enter your display name</h2>
+            <input id="username-input" type="text" placeholder="Username">
+            <button id="username-submit">Join Chat</button>
+        </div>
+    </div>
+
+    <script src="{% static 'chat/script.js' %}"></script>
+</body>
+</html>
